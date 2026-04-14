@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa I.B. | Gestión de Aprovisionamiento Estratégico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-title { font-family: 'Playfair Display', serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+        .step-number {
+            -webkit-text-stroke: 1px #3b82f6;
+            color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <!-- Header / Nav -->
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">IB</div>
+                <span class="font-bold text-xl tracking-tight text-slate-800 uppercase">Empresa I.B.</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm text-slate-600 uppercase tracking-widest">
+                <a href="#inicio" class="hover:text-blue-600 transition-colors">Inicio</a>
+                <a href="#proceso" class="hover:text-blue-600 transition-colors">Modelo Rocha</a>
+                <a href="#indicadores" class="hover:text-blue-600 transition-colors">KPIs</a>
+                <a href="#estrategia" class="hover:text-blue-600 transition-colors">Estrategia</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-blue-50/50 skew-x-12 translate-x-20"></div>
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="flex-1 space-y-8">
+                    <div class="inline-flex items-center space-x-2 bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
+                        <span>Hoja de Ruta 2024</span>
+                    </div>
+                    <h1 class="hero-title text-5xl lg:text-7xl leading-tight text-slate-900">
+                        Gestión de Aprovisionamiento <span class="text-blue-600">Estratégico</span>
+                    </h1>
+                    <p class="text-lg text-slate-600 max-w-xl leading-relaxed">
+                        Transición de un modelo de compras transaccionales hacia una cadena de suministro optimizada, garantizando el material correcto, en el momento preciso y al mejor costo técnico.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <div class="flex -space-x-3">
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 flex items-center justify-center text-xs font-bold uppercase">JD</div>
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 flex items-center justify-center text-xs font-bold uppercase">NG</div>
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 flex items-center justify-center text-xs font-bold uppercase">AR</div>
+                        </div>
+                        <div class="text-sm">
+                            <p class="font-bold text-slate-800">Equipo de Logística</p>
+                            <p class="text-slate-500">Juan Rojas, Nicolás Guzmán, Alison Roux</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 relative">
+                    <div class="w-full aspect-square bg-slate-200 rounded-2xl overflow-hidden shadow-2xl relative">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=1000" alt="Logistics Center" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-blue-600/10"></div>
+                    </div>
+                    <!-- Stats Floating Card -->
+                    <div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-xl shadow-xl hidden md:block">
+                        <div class="text-blue-600 font-bold text-3xl mb-1">Modelo Rocha</div>
+                        <div class="text-slate-500 text-sm uppercase tracking-wider font-semibold">Teoría de Aprovisionamiento</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Concepto Rocha -->
+    <section id="proceso" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4">Procedimiento Estandarizado</h2>
+                <h3 class="text-4xl font-bold text-slate-900 mb-6">El Flujo Técnico de Compras</h3>
+                <p class="text-slate-600">Implementamos el modelo de Rocha (2020) para eliminar la desorganización operativa entre gerencia, producción y bodega.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Step 1 -->
+                <div class="group p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 relative">
+                    <span class="step-number text-6xl font-black absolute top-4 right-4 opacity-20">01</span>
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg mb-6 flex items-center justify-center text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Detección y Justificación</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Ubicación de la necesidad vía cliente interno. Cero compras sin requisición justificada.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="group p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 relative">
+                    <span class="step-number text-6xl font-black absolute top-4 right-4 opacity-20">02</span>
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg mb-6 flex items-center justify-center text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Clasificación de Proveedores</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Evaluación integral: capacidad de respuesta, financiamiento y cualidades técnicas.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="group p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 relative">
+                    <span class="step-number text-6xl font-black absolute top-4 right-4 opacity-20">03</span>
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg mb-6 flex items-center justify-center text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Análisis de Lead Time</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Negociación crítica de tiempos de entrega para asegurar que el stock de químicos nunca falle.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="group p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 relative">
+                    <span class="step-number text-6xl font-black absolute top-4 right-4 opacity-20">04</span>
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg mb-6 flex items-center justify-center text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Formalización y Control</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Ejecución de compra y seguimiento continuo del flujo de materiales sin interrupciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: KPIs -->
+    <section id="indicadores" class="py-24 bg-slate-900 text-white overflow-hidden relative">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M0 100 L100 0 L100 100 Z" fill="white" />
+            </svg>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-blue-400 font-bold uppercase tracking-widest text-sm mb-4">Métricas de Éxito</h2>
+                    <h3 class="text-4xl font-bold">Indicadores de Evaluación (KPIs)</h3>
+                </div>
+                <p class="text-slate-400 text-sm max-w-sm">Evaluación anual de eficiencia en el cierre de ciclo, enfocada en la optimización de la cadena de suministro.</p>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-slate-700">
+                            <th class="py-6 text-slate-400 font-medium uppercase tracking-wider text-xs">Indicador (KPI)</th>
+                            <th class="py-6 text-slate-400 font-medium uppercase tracking-wider text-xs px-4">Definición Técnica</th>
+                            <th class="py-6 text-slate-400 font-medium uppercase tracking-wider text-xs">Objetivo Estratégico</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr class="hover:bg-slate-800/50 transition-colors group">
+                            <td class="py-8 font-bold text-lg group-hover:text-blue-400 transition-colors">Nivel de Servicio Interno</td>
+                            <td class="py-8 text-slate-300 px-4">% de pedidos atendidos sin retraso.</td>
+                            <td class="py-8">
+                                <span class="bg-blue-900/40 text-blue-300 px-3 py-1 rounded text-xs border border-blue-800">Continuidad Operativa</span>
+                            </td>
+                        </tr>
+                        <tr class="hover:bg-slate-800/50 transition-colors group">
+                            <td class="py-8 font-bold text-lg group-hover:text-blue-400 transition-colors">Confiabilidad Lead Time</td>
+                            <td class="py-8 text-slate-300 px-4">Desviación entre fecha pactada y real.</td>
+                            <td class="py-8 text-slate-400">Minimizar incertidumbre.</td>
+                        </tr>
+                        <tr class="hover:bg-slate-800/50 transition-colors group">
+                            <td class="py-8 font-bold text-lg group-hover:text-blue-400 transition-colors">Eficiencia Costo Total</td>
+                            <td class="py-8 text-slate-300 px-4">Relación Calidad / Costo total (fletes).</td>
+                            <td class="py-8 text-slate-400">Reducción de costos sin pérdida técnica.</td>
+                        </tr>
+                        <tr class="hover:bg-slate-800/50 transition-colors group">
+                            <td class="py-8 font-bold text-lg group-hover:text-blue-400 transition-colors">Rotación de Materias Primas</td>
+                            <td class="py-8 text-slate-300 px-4">Frecuencia de renovación de inventario.</td>
+                            <td class="py-8 text-slate-400">Evitar obsolescencia y sobrecosto.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Estrategia -->
+    <section id="estrategia" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-blue-600 font-bold uppercase tracking-widest text-sm">Postura Corporativa</h2>
+                    <h3 class="text-4xl font-bold text-slate-900 leading-tight">Análisis de Gestión <br> Estratégica Adaptativa</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0 text-blue-600">✓</div>
+                            <div>
+                                <h4 class="font-bold text-slate-800">Compras de Amortiguación</h4>
+                                <p class="text-slate-600 text-sm">Protección del margen de utilidad frente a fluctuaciones en precios de materias primas químicas.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0 text-blue-600">✓</div>
+                            <div>
+                                <h4 class="font-bold text-slate-800">Sistemas Híbridos (Push & Pull)</h4>
+                                <p class="text-slate-600 text-sm">Pull para baja rotación y Push para insumos críticos, evitando paros de planta.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0 text-blue-600">✓</div>
+                            <div>
+                                <h4 class="font-bold text-slate-800">Criterio de Mercadeo</h4>
+                                <p class="text-slate-600 text-sm">Alineación directa con la demanda real para evitar almacenamiento estático innecesario.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-4">
+                        <div class="h-64 bg-blue-600 rounded-2xl overflow-hidden shadow-lg transform translate-y-8">
+                             <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover opacity-80" alt="Strategy">
+                        </div>
+                        <div class="h-48 bg-slate-800 rounded-2xl p-6 text-white flex flex-col justify-end">
+                            <p class="text-2xl font-bold">Push</p>
+                            <p class="text-slate-400 text-xs uppercase tracking-widest">Pronósticos Críticos</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="h-48 bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-end">
+                            <p class="text-2xl font-bold text-blue-600">Pull</p>
+                            <p class="text-slate-500 text-xs uppercase tracking-widest">Baja Rotación</p>
+                        </div>
+                        <div class="h-64 bg-slate-300 rounded-2xl overflow-hidden shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1553028826-f4804a6dba3b?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="Marketing Alignment">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">IB</div>
+                <span class="font-bold text-slate-800 uppercase tracking-tighter">Empresa I.B.</span>
+            </div>
+            <p class="text-slate-400 text-sm">© 2024 Proyecto de Gestión Logística. Basado en Rocha (2020).</p>
+            <div class="flex space-x-6 text-slate-400 text-sm font-semibold uppercase">
+                <span>Juan David Rojas</span>
+                <span>Nicolás Guzmán</span>
+                <span>Alison Roux</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
